@@ -1,0 +1,13 @@
+# Local copies of the source site (large, not ours to share)
+/original/
+/raw/
+/report.json
+
+# Earlier redesign, not used
+/piano-version/
+
+.vercel/
+node_modules/
+.env*
+Thumbs.db
+.DS_Store

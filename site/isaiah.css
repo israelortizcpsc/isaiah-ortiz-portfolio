@@ -1,0 +1,19 @@
+/* Isaiah's photos in the original photo frames */
+/* The cover is shown whole, never cropped */
+.new_img.is--aspect-r.anden,.new_img.is--aspect-r.komponist{background:url(/img/teaching-music-cover.webp) 50% 50%/contain no-repeat!important}
+.new_img.is--aspect-r.f-rste{background:url(/img/portrait.webp) 45% 0/cover no-repeat!important}
+/* Loading screen: rehearsal photo on black, magazine cover uncovered by the white page, then the portrait slides up */
+.allerf-rstebillede.is--aspect-r{background:url(/img/teaching-music-cover.webp) 50% 50%/contain no-repeat!important}
+.allerf-rstebillede.is--aspect-r.sort{background:url(/img/chamber.webp) 60% 50%/cover no-repeat!important}
+.allerf-rstebillede.is--aspect-r.io-wipe{opacity:1!important}
+.new_img.is--aspect-r.tredje,.new_img.is--aspect-r.spilklaver{background-image:url(/img/chamber.webp)!important;background-position:60% 50%}
+.new_img.is--aspect-r.biografi1{background-image:url(/img/portrait.webp)!important;background-position:50% 0}
+.new_img.is--aspect-r.dirigent{background-image:url(/img/cello-detail.webp)!important;background-position:50% 30%}
+.contact-img.is--aspect-r,.pf-contact-native-mono-v9-1,.pf-contact-native-mono-v9-2{background-image:url(/img/portrait.webp)!important;background-position:50% 0}
+/* Phones: the side labels sit behind the photos, so keep them from peeking out */
+@media(max-width:991px){.rotated-overlow{display:none!important}}
+/* The original mirrors this photo, which would put the cello on the wrong side */
+.contact-img.is--aspect-r{transform:none!important}
+.pf-sedna-cover-wrap{aspect-ratio:1090/1443!important}
+/* Lines still waiting for real details */
+mark{background:none;color:inherit;opacity:.55;font-style:italic}
